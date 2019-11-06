@@ -2,7 +2,7 @@ Ladder is a system for tracking professional growth. The goal is to provide answ
 
 > how do I become a better developer?
 
-, and to allow conversation around that question.
+and to allow conversation around that question.
 
 ## How to Use It
 1. Go to the system and log in using your Azure credentials.
