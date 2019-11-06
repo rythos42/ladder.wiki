@@ -13,4 +13,6 @@ and to allow conversation around that question.
 6. They will evaluate your claim, and either accept it or start a conversation around it.
 7. Rinse and repeat #6 until the endorser feels that accepting the claim is a resounding and enthusiastic "yes".
 
+Check out the _Guidelines and Questions_ page for more details.
+
 This process is a _work in progress_ and I welcome all suggestions, comments and concerns surrounding it!
