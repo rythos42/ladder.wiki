@@ -21,10 +21,10 @@ Your goal is to help someone else with their growth, it is not to be a gatekeepe
 
 # Questions
 
-1. [How can I still keep things amicable between myself and a person who’s endorsement I’m not sure of?](#how-can-I-still-keep-things-amicable-between-myself-and-a-person-whos-endorsement-Im-not-sure-of)
-2. Should more senior members seek our endorsements from more junior members?
-3. How can I properly evaluate someone, knowing that this may impact their compensation?
-4. Can other departments get involved, or is this an Engineering only process?
+1. [How can I still keep things amicable between myself and a person who’s endorsement I’m not sure of?](#how-can-I-still-keep-things-amicable-between-myself-and-a-person-whos-endorsement-im-not-sure-of)
+2. [Should more senior members seek our endorsements from more junior members?](#should-more-senior-members-seek-our-endorsements-from-more-junior-members)
+3. [How can I properly evaluate someone, knowing that this may impact their compensation?](#how-can-I-properly-evaluate-someone-knowing-that-this-may-impact-their-compensation)
+4. [Can other departments get involved, or is this an Engineering only process?](#can-other-departments-get-involved-or-is-this-an-engineering-only-process)
 
 ## How can I still keep things amicable between myself and a person who’s endorsement I’m not sure of?
 A good first step is to ask probing questions. A good question will make the claimer think more about the skill, and possibly provide other ideas of how to approach it. 
