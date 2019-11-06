@@ -14,10 +14,10 @@ If you aren't sure what to do next, seek out a mentor to assist you.
 
 Your goal is to help someone else with their growth, it is not to be a gatekeeper on that growth. You are not a rubber-stamp, you are a guide and mentor.
 
-* If the claim is not a _resounding and enthusiastic yes_, start a discussion. This is not a rejection of the claim, it is the start of a conversation.
+* If the claim is not a **resounding and enthusiastic yes**, start a discussion. This is not a rejection of the claim, it is the start of a conversation.
 * If you think that the person is part-way there, start a discussion and provide clear sub-goals to assist them. 
 * If you aren't sure, seek out someone else to help you evaluate.
-* Be candid, without being _brutally honest_.
+* **Be candid**, without being brutally honest.
 
 # Questions
 
