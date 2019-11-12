@@ -25,9 +25,12 @@ Your goal is to help someone else with their growth, it is not to be a gatekeepe
 2. [Should more senior members seek our endorsements from more junior members?](#should-more-senior-members-seek-our-endorsements-from-more-junior-members)
 3. [How can I properly evaluate someone, knowing that this may impact their compensation?](#how-can-I-properly-evaluate-someone-knowing-that-this-may-impact-their-compensation)
 4. [Can other departments get involved, or is this an Engineering only process?](#can-other-departments-get-involved-or-is-this-an-engineering-only-process)
+5. [How do I set my profile photo?](#how-do-I-set-my-profile-photo)
 
 ## How can I still keep things amicable between myself and a person who’s endorsement I’m not sure of?
 A good first step is to ask probing questions. A good question will make the claimer think more about the skill, and possibly provide other ideas of how to approach it. 
+
+If you don't want to endorse a claim, it is now your responsibility to determine what actions the claimer would need to take in order to get an endorsement from you. (Unless Eng I is asking for a CTO claim, in which case the answer can be "you'll need a few more years). Be sure to provide _practical, achievable and concrete_ actions to be taken.
 
 ## Should more senior members seek our endorsements from more junior members?
 You should ask for endorsements from whomever you think is _best suited_ to judge your claim. In some cases that may be someone more senior, or more junior. This should be a collaborative process, that does not necessarily require company hierarchies.
@@ -46,7 +49,8 @@ As with #2, you should seek our endorsement from people best suited to judge you
 
 If this process turns out to have value, perhaps we'll consider how to involve other members of the company.
 
-
+## How do I set my profile photo?
+https://support.office.com/en-us/article/add-your-profile-photo-to-office-365-2eaf93fd-b3f1-43b9-9cdc-bdcd548435b7
 
 
 
